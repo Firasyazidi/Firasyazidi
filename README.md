@@ -1,6 +1,6 @@
 # Hi, I'm Mohamed Firas Yazidi 👋
 
-**Applied AI, ML, MLOps & LLMOps Engineer** · Final-year Engineering Student at **CY Tech (EISTI)** · AI Engineer Intern @ **Hiboo** *(Paris, France)*
+**Applied AI, ML, MLOps & LLMOps Engineer** · Final-year Engineering Student at **CY Tech (EISTI)** · Fullstack AI & Data Platform Intern @ **Hiboo** *(Paris, France)*
 
 Available for a full-time role (**CDI**) starting **December 2026** (Paris · Luxembourg · Ireland · Netherlands).
 
@@ -28,8 +28,8 @@ Available for a full-time role (**CDI**) starting **December 2026** (Paris · Lu
 
 ## 📊 Verified Production Impact
 
-- **Hiboo (AI Engineer Intern, 2026 — *Equipment Data Platform for industrial & construction fleets*):** Audited **67.6M** industrial fault-code occurrences over 12 months with Python, SQL, Polars & Databricks; built Fault Code Insights (Notion), raised text-classification macro F1 from **0.678 → 0.734** (TF-IDF + BERT, MLflow), and evaluated a production classifier reaching **65.4% Automation Rate at 95% precision** (Alert Score **0.847**) in an end-to-end Databricks pilot.
-- **Tunisie Telecom (ML Engineer Intern, 2025 — *Tunisia's incumbent telecom operator*):** Built a modular Python + MLflow XGBoost pipeline (**85% accuracy, 87% recall, 0.86 F1**) driving a **+12% conversion lift** in A/B testing.
+- **Hiboo, Fullstack AI & Data Platform Intern (2026).** Built Fault Code Insights in React, TypeScript and FastAPI to explore **67.6 million fault-code occurrences**. Benchmarked three logistic regression models using TF-IDF, BERT and both combined. Then evaluated **Jev**, Hiboo’s existing classifier, on **185 test codes**. At 95% precision, Jev classified **65.4%** of codes automatically compared with **47%** for the TF-IDF baseline. Alert Score rose from **0.699 to 0.847**. The Databricks pilot routed uncertain cases for human review.
+- **Tunisie Telecom, MLOps & AI Engineer Intern (2025).** Compared **logistic regression, random forest and XGBoost** to predict next-month mobile top-ups. Selected XGBoost (85% accuracy, 87% recall, 0.86 F1). Built a language-model assistant to recommend a top-up offer that fit each customer’s usage. It checked the promotions catalog, customer eligibility and discount limits before sending a recommendation. **No invalid offers in 500 test cases.** A separate live A/B test measured a **12% conversion lift** over the previous model.
 - **YSSM Tech (ML Engineer Intern, 2024 — *Consulting & e-commerce solutions*):** Built a Django + PostgreSQL e-commerce CRM backend with Dockerized real-time XGBoost REST scoring (**90% accuracy, 0.85 F1**), driving a **+10% A/B conversion lift**.
 
 ---
