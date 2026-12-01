@@ -30,7 +30,7 @@ Available for a full-time role (**CDI**) starting **December 2026** (Paris · Lu
 
 - **Hiboo, Fullstack AI & Data Platform Intern (2026).** Built Fault Code Insights in React, TypeScript and FastAPI to explore **67.6 million fault-code occurrences**. Benchmarked three logistic regression models using TF-IDF, BERT and both combined. Then evaluated **Jev**, Hiboo’s existing classifier, on **185 test codes**. At 95% precision, Jev classified **65.4%** of codes automatically compared with **47%** for the TF-IDF baseline. Alert Score rose from **0.699 to 0.847**. The Databricks pilot routed uncertain cases for human review.
 - **Tunisie Telecom, MLOps & AI Engineer Intern (2025).** Compared **logistic regression, random forest and XGBoost** to predict next-month mobile top-ups. Selected XGBoost (85% accuracy, 87% recall, 0.86 F1). Built a language-model assistant to recommend a top-up offer that fit each customer’s usage. It checked the promotions catalog, customer eligibility and discount limits before sending a recommendation. **No invalid offers in 500 test cases.** A separate live A/B test measured a **12% conversion lift** over the previous model.
-- **YSSM Tech (ML Engineer Intern, 2024 — *Consulting & e-commerce solutions*):** Built a Django + PostgreSQL e-commerce CRM backend with Dockerized real-time XGBoost REST scoring (**90% accuracy, 0.85 F1**), driving a **+10% A/B conversion lift**.
+- **YSSM Tech (Fullstack Software & ML Engineer Intern, 2024 — *Consulting & e-commerce solutions*):** Built a Django + PostgreSQL e-commerce CRM backend with Dockerized real-time XGBoost REST scoring (**90% accuracy, 0.85 F1**), driving a **+10% A/B conversion lift**.
 
 ---
 
@@ -45,6 +45,7 @@ Available for a full-time role (**CDI**) starting **December 2026** (Paris · Lu
 
 ### Languages & Data
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-025E8C?style=flat&logo=postgresql&logoColor=white)
 ![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat&logo=polars&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
@@ -60,7 +61,8 @@ Available for a full-time role (**CDI**) starting **December 2026** (Paris · Lu
 ![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
 
-### Backend, MLOps & Visualization
+### Fullstack, MLOps & Visualization
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white)
